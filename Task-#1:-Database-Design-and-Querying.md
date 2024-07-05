@@ -2,7 +2,7 @@
 
 #### Database Schema Design:
 
-**Target:** Design a MySQL database schema that can store DAF fee ranges effectively.
+**Target: Design a MySQL database schema that can store DAF fee ranges effectively. Our goal is to store fee ranges in single cells for each DAF in our database. Storing data in JSON format may make it possible to call range values.
 
 **Fee Ranges Explained:**
 - Minimum and Maximum Values: Specifies the range of DAF sizes for which the fee applies. For example, a fee range might apply to DAFs between $0 and $25,000, and another fee range might apply to DAFs between $25,000 to $100,000.
