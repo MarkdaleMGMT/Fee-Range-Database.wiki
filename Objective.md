@@ -7,4 +7,4 @@ This task aims to test your proficiency with database design, MySQL, SQL queries
 We anticipate these tasks taking no more than a couple of hours.
 
 ## Tasks:
-You can choose to complete either [Task #1 ](https://github.com/MarkdaleMGMT/Fee-Range-Database/wiki/Task-%231:-Database-Design-and-Querying), Task #2, or both.
+You can choose to complete either [Task #1 ](https://github.com/MarkdaleMGMT/Fee-Range-Database/wiki/Task-%231:-Database-Design-and-Querying), [Task #2](https://github.com/MarkdaleMGMT/Fee-Range-Database/wiki/Task-%232:-Hosting-and-Integration), or both.
