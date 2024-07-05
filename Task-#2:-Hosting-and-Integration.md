@@ -14,6 +14,7 @@
 
 - **Code Interaction:** Decide where the code for interacting with the database will reside.
 - **Data Integration:** Consider how to pull data from Google Sheets and integrate it into the database.
+- **MySQL GUI: PHPMyAdmin, MySQL Workbench, etc?
 - **Maintenance:** Outline how to maintain and update the database regularly.
 - **Documentation:** Provide documentation on how the code interacts with the database and include example code snippets.
 
