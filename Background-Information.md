@@ -22,3 +22,5 @@ However, we encourage you to use your creativity and make suggestions on the bes
 - **Feedback:** Feel free to provide your feedback about these challenge tasks and how we could improve this process in the future.
 
 Good luck, and we look forward to seeing your solutions!
+
+Start the challenge [here](https://github.com/MarkdaleMGMT/Fee-Range-Database/wiki/Objective)
