@@ -1,1 +1,1 @@
-Welcome to the DAF Fee Range Database Challenge! This repository contains all the necessary information and tasks you need to complete the challenge. We aim to test your proficiency with database design, MySQL, SQL queries, cloud hosting, and integrating data from external sources.
+Welcome to the DAF Fee Range Database Challenge! This repository contains all the necessary information and tasks you need to complete the challenge. 
