@@ -23,4 +23,4 @@ Design a MySQL database schema that can store DAF fee ranges effectively. Our go
 
 **Documentation:** Include comments in your SQL scripts explaining each step.
 
-**Submission:** Share your SQL schema file, the SQL queries, and documentation with your chosen deadline.
+**Submission:** Share your SQL schema file, the SQL queries, and any additional documentation by your chosen deadline to caliya@markdalemanagement.com
