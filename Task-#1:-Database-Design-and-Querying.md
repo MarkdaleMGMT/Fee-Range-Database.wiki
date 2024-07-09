@@ -12,7 +12,7 @@ Design a MySQL database schema that can store DAF fee ranges effectively. Our go
 - Description: Any additional notes or details about the fee range.
 
 **Requirements:**
-- Fields: `min_value`, `max_value`, `fee`, `fee_type`, `effective_date`, `description`.
+- Suggested Fields: `fee range`, `fee_type`, `effective_date`, `description`.
 - Schema: Create a schema that handles various DAF sizes and their respective fees.
 - Data Integrity: Ensure the database schema can handle null values and has constraints to maintain data integrity.
 - Documentation: Provide documentation explaining the schema and the relationships between tables.
