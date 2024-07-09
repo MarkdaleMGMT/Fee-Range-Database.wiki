@@ -14,6 +14,10 @@ We suggest using Google App Script within a Google Sheet as middleware. This scr
 
 However, we encourage you to use your creativity and make suggestions on the best way to achieve integration. If you believe there is a more efficient or scalable method, feel free to propose it.
 
+## What are Donor Advised Funds?
+
+Donor Advised Funds (or "DAFs") are a type of charitable investment account. Donor advised funds are like "mutual funds" for charitable giving. Hundreds of Canadian charities offer these types of accounts. So, navigating the choices is often daunting for typical donors. Our proposed Donor Advised Funds Database aims to bring clarity to donors using these planned giving tools. Our Donor Advised Fund database will list DAFs available in Canada, their features, and their fees.
+
 ## FAQs
 
 - **Missing Information?** If any information seems absent or ambiguous, use your discretion and make educated assumptions. Creativity is encouraged.
