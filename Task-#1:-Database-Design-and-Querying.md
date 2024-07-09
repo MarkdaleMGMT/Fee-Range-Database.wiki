@@ -18,7 +18,7 @@ Design a MySQL database schema that can store DAF fee ranges effectively. Our go
 - Documentation: Provide documentation explaining the schema and the relationships between tables.
 
 **SQL Queries:**
-- **Query 1:** Write a query to retrieve the top ten DAF fees for a given DAF size (e.g., $25,000).
+- **Query 1:** Write a query to retrieve the top ten DAF fees for a given DAF account size (e.g., $25,000).
 - **Query 2:** Write a query to list all DAF fees ranked from highest to lowest.
 
 **Documentation:** Include comments in your SQL scripts explaining each step.
