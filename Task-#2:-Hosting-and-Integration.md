@@ -24,4 +24,4 @@
 - **Google Sheets:** Incorporate the existing Google Sheets database into the new system, outlining steps for data migration and synchronization.
 - **Transition Plan:** Provide a plan for transitioning from the current setup to the new database-driven approach.
 
-**Submission:** Share your hosting comparison report, setup guide, interaction plan, and integration plan by your chosen deadline.
+**Submission:** Share your hosting comparison report, setup guide, interaction plan, and integration plan by your chosen deadline to caliya@markdalemanagement.com
